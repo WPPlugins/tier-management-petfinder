@@ -8,7 +8,7 @@ Author URI: https://inventive-spirit.de/
 Text Domain: tier-management-petfinder
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
-Version: 3.7.0
+Version: 3.7.1
 */
 
 use Yoast\WP\SEO\Presenters\Twitter\Image_Presenter as Twitter_Image_Presenter;
@@ -36,8 +36,51 @@ function kwm_petfinder_sanitize_service_provider($value) {
 
 define('KWM_PETFINDER_SERVICE_URL', kwm_petfinder_service_url());
 define('KWM_PETFINDER_API_ENDPOINT', KWM_PETFINDER_SERVICE_URL . '/api/v1');
+
+function kwm_petfinder_fundraiser_enabled_from($endpoint, $api_key) {
+    $response = wp_remote_get($endpoint, array(
+        'headers' => array(
+            'X-Api-Key' => $api_key,
+        ),
+        'timeout' => 5,
+    ));
+
+    if (is_wp_error($response) || (int) wp_remote_retrieve_response_code($response) !== 200) {
+        return null;
+    }
+
+    $body = json_decode(wp_remote_retrieve_body($response), true);
+    if (!is_array($body) || !array_key_exists('aktionenManagement', $body)) {
+        return null;
+    }
+
+    return (int) $body['aktionenManagement'] === 1;
+}
+
+function kwm_petfinder_fundraiser_enabled() {
+    $api_key = (string) get_option('kw_pefinder_api_key');
+    if ($api_key === '') {
+        return false;
+    }
+
+    $base = rtrim(kwm_petfinder_service_url(), '/');
+    $endpoints = array(
+        $base . '/api/v1/config',
+        $base . '/api/server.php?entity=config',
+    );
+
+    foreach ($endpoints as $endpoint) {
+        $enabled = kwm_petfinder_fundraiser_enabled_from($endpoint, $api_key);
+        if ($enabled !== null) {
+            return $enabled;
+        }
+    }
+
+    return false;
+}
+
 define('KWM_PETFINDER_IMAGE_BASE', KWM_PETFINDER_SERVICE_URL . '/modules/Tier-Management/');
-define('KWM_PETFINDER_VERSION', '3.7.0');
+define('KWM_PETFINDER_VERSION', '3.7.1');
 
 require_once(plugin_dir_path( __FILE__ ) . 'globals.php');
 require_once(plugin_dir_path( __FILE__ ) . 'options.php');

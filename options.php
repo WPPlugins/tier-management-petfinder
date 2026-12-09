@@ -21,9 +21,11 @@ function kwm_petfinder_create_menu()
     add_submenu_page('kwm-petfinder-settings', 'Petfinder Einstellungen - Sichtbare Felder', 'Sichtbare Felder', 'administrator', 'kwm-petfinder-settings-field-visibility', 'kwm_petfinder_settings_page_field_visibility');
     add_submenu_page('kwm-petfinder-settings', 'Petfinder Einstellungen - Texte', 'Texte', 'administrator', 'kwm-petfinder-settings-texts', 'kwm_petfinder_settings_page_texts');
     add_submenu_page('kwm-petfinder-settings', 'Petfinder Einstellungen - Shortcode', 'Shortcode', 'administrator', 'kwm-petfinder-settings-shortcode', 'kwm_petfinder_settings_page_shortcode');
-    add_submenu_page('kwm-petfinder-settings', 'Petfinder Einstellungen - Spendenaktionen', 'Spendenaktionen', 'administrator', 'kwm-petfinder-settings-fundraiser', 'kwm_petfinder_settings_page_fundraiser');
-    add_submenu_page('kwm-petfinder-settings', 'Petfinder Einstellungen - Spenden-Konfiguration', 'Spenden-Konfiguration', 'administrator', 'kwm-petfinder-settings-fundraiser-configuration', 'kwm_petfinder_settings_page_fundraiser_configuration');
-    add_submenu_page(null, 'Petfinder Einstellungen - Spendenaktionen Details', 'Spendenaktionen Details', 'administrator', 'kwm-petfinder-settings-fundraiser-details', 'kwm_petfinder_settings_page_fundraiser_details');
+    if (kwm_petfinder_fundraiser_enabled()) {
+        add_submenu_page('kwm-petfinder-settings', 'Petfinder Einstellungen - Spendenaktionen', 'Spendenaktionen', 'administrator', 'kwm-petfinder-settings-fundraiser', 'kwm_petfinder_settings_page_fundraiser');
+        add_submenu_page('kwm-petfinder-settings', 'Petfinder Einstellungen - Spenden-Konfiguration', 'Spenden-Konfiguration', 'administrator', 'kwm-petfinder-settings-fundraiser-configuration', 'kwm_petfinder_settings_page_fundraiser_configuration');
+        add_submenu_page(null, 'Petfinder Einstellungen - Spendenaktionen Details', 'Spendenaktionen Details', 'administrator', 'kwm-petfinder-settings-fundraiser-details', 'kwm_petfinder_settings_page_fundraiser_details');
+    }
     add_action('admin_init', 'kwm_petfinder_register_settings');
 }
 

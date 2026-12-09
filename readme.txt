@@ -3,7 +3,7 @@ Contributors: sque
 Tags: pet, animals, shelter, pet-manager, adoption
 Requires at least: 6.6
 Tested up to: 7.1
-Stable tag: 3.7.0
+Stable tag: 3.7.1
 Requires PHP: 7.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -30,7 +30,7 @@ The plugin interface is in German.
 * Several list layouts
 * Contact through the caretaker, a foster home, manual details, an internal form or an external form
 * Separate forms for adoption and sponsorship requests
-* Support for [Contact Form 7](https://wordpress.org/plugins/contact-form-7/)
+* Support for [Contact Form 7](https://wordpress.org/plugins/contact-form-7/) and any other form generator handling GET variables
 * Internal requests can be stored in Pet-Manager
 * Each field can be shown or hidden
 * Sponsorship need, received sponsorships and a separate sponsor list
@@ -38,19 +38,19 @@ The plugin interface is in German.
 * Column counts for the wish list and the order window, including separate mobile counts
 * Choice of service host: KW-Management or Inventive Spirit
 
-The fundraiser shortcode [kwm-petfinder-fundraiser id="1"] can stand alone or on the same page as [kwm-petfinder]. The number is the campaign id in Pet-Manager. Empty shortcode attributes fall back to the saved fundraiser settings. The order button is disabled when an animal has no open items left. In WordPress admin, the fundraiser screens list campaigns, edit the display and show donor email, submission time and message for each item.
+The fundraiser shortcode [kwm-petfinder-fundraiser id="1"] can stand alone or on the same page as [kwm-petfinder]. The number is the campaign id in Pet-Manager. Empty shortcode attributes fall back to the saved fundraiser settings. The order button is disabled when an animal has no open items left. In WordPress admin, the fundraiser screens list campaigns, edit the display and show donor email, submission time and message for each item. Those screens are shown only when Aktionen-Management is enabled in Pet-Manager.
 
 
 == Installation ==
 
-Genaue Installations- und Updateanweisungen finden Sie im [Onlinehandbuch](https://helpcenter.kw-management.de/portal/de/kb/articles/installation-des-wordpress-plugins)
+Genaue Installations- und Updateanweisungen finden Sie im [Onlinehandbuch](https://helpcenter.pet-manager.eu/knowledge-base/installation-des-wordpress-plugins/)
 
 
 == Frequently Asked Questions ==
 
 = Kann ich mit diesem Plugin meine Tiere online verwalten? =
 
-Dieses Plugin nutzt die Daten aus dem [Pet-Manager](https://www.pet-man.eu/) und kann nicht alleine verwendet werden. Damit Sie dieses Plugin nutzen können, muss zum Pet-Manager das Modul Homepage-Management gebucht werden. Dies ist mit weiteren Kosten verbunden.
+Dieses Plugin nutzt die Daten aus dem [Pet-Manager](https://www.pet-manager.eu/) und kann nicht alleine verwendet werden. Damit Sie dieses Plugin nutzen können, muss zum Pet-Manager das Modul Homepage-Management gebucht werden. Dies ist mit weiteren Kosten verbunden.
 
 = Ist die Nutzung des Plugins kostenlos? =
 
@@ -58,20 +58,20 @@ Für die Nutzung des Plugins ist das Modul Homepage-Management als kostenpflicht
 
 = Wo erhalte ich Support? =
 
-Im [Onlinehandbuch](https://helpcenter.kw-management.de/portal/de/kb/articles/installation-des-wordpress-plugins) finden Sie viele nützliche Anleitungen und Tipps. Zusätzlich erhält jeder Kunde des Pet-Manager ein Freikontingent und Zugang zum Ticketsystem. Supportanfragen werden innerhalb des vereinbarten Servicelevels bearbeitet.
+Im [Onlinehandbuch](https://helpcenter.pet-manager.eu/knowledge-base/installation-des-wordpress-plugins/) finden Sie viele nützliche Anleitungen und Tipps. Zusätzlich erhält jeder Kunde des Pet-Manager ein Freikontingent und Zugang zum Ticketsystem. Supportanfragen werden innerhalb des vereinbarten Servicelevels bearbeitet.
 Ein Support hier auf WordPress.org findet nicht statt!
 
 = Kann ich den Pet-Manager testen? =
 
-Sie können den Pet-manager 30 Tage kostenlos und ohne Verpflichtung testen! Weitere infos finden Sie auf [https://www.pet-man.eu/](https://www.pet-man.eu/)
+Sie können den Pet-manager 30 Tage kostenlos und ohne Verpflichtung testen! Weitere infos finden Sie auf [https://www.pet-manager.eu/](https://www.pet-manager.eu/)
 
 = Wie können Daten an ein externes Formular übergeben werden? =
 
-Bei Einsatz des Plugins [Contact Form 7](https://de.wordpress.org/plugins/contact-form-7/) können verschiedene Daten automatisch an das Formular übergeben werden. Hierzu gehören neben dem Tiernamen auch die ID, die laufende Nummer, die interne Bezeichnung, die E-Mail des Empfängers und der Aufenthaltsort. Eine genaue Anleitung finden Sie im [Onlinehandbuch](https://helpcenter.kw-management.de/portal/de/kb/articles/%C3%BCbergabe-an-contact-form-7).
+Bei Einsatz z.B. des Plugins [Contact Form 7](https://de.wordpress.org/plugins/contact-form-7/) können verschiedene Daten automatisch an das Formular übergeben werden. Hierzu gehören neben dem Tiernamen auch die ID, die laufende Nummer, die interne Bezeichnung, die E-Mail des Empfängers und der Aufenthaltsort. Eine genaue Anleitung finden Sie im [Onlinehandbuch](https://helpcenter.pet-manager.eu/knowledge-base/uebergabe-an-contact-form-7/).
 
 = Kann das Aussehen der Listen individuell angepasst werden? =
 
-Neben den eingebauten Konfigurationsmöglichkeiten für die Listen- und der Detailansicht, kann das gesamte Aussehen durch individuelle CSS Anpassungen geändert werden. Eine Anleitung hierzu finden Sie im [Onlinehandbuch](https://helpcenter.kw-management.de/portal/de/kb/articles/individuelle-gestaltung-der-anzeige)
+Neben den eingebauten Konfigurationsmöglichkeiten für die Listen- und der Detailansicht, kann das gesamte Aussehen durch individuelle CSS Anpassungen geändert werden. Eine Anleitung hierzu finden Sie im [Onlinehandbuch](https://helpcenter.pet-manager.eu/knowledge-base/individuelle-gestaltung-der-anzeige/)
 
 == Screenshots ==
 
@@ -87,6 +87,9 @@ Neben den eingebauten Konfigurationsmöglichkeiten für die Listen- und der Deta
 
 
 == Changelog ==
+
+= 3.7.1 =
+* Menüpunkte für Spendenaktionen erscheinen nur, wenn Aktionen-Management im Pet-Manager aktiv ist
 
 = 3.7.0 =
 * Spendenaktionen über den Shortcode [kwm-petfinder-fundraiser]
@@ -274,6 +277,9 @@ Neben den eingebauten Konfigurationsmöglichkeiten für die Listen- und der Deta
 *Release Datum - 13.06.2019*
 
 == Upgrade Notice ==
+
+= 3.7.1 =
+Fundraiser admin screens follow the Aktionen-Management switch in Pet-Manager.
 
 = 3.7.0 =
 Fundraisers are available. After updating, check which fields and sections are visible.
