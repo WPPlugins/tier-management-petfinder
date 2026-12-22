@@ -3,7 +3,7 @@ Contributors: sque
 Tags: pet, animals, shelter, pet-manager, adoption
 Requires at least: 6.6
 Tested up to: 7.1
-Stable tag: 3.7.1
+Stable tag: 3.7.2
 Requires PHP: 7.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -87,6 +87,9 @@ Neben den eingebauten Konfigurationsmöglichkeiten für die Listen- und der Deta
 
 
 == Changelog ==
+
+= 3.7.2 =
+* Bestellfenster der Spendenaktion nutzt auf dem Handy die mobile Spaltenzahl und lässt sich scrollen
 
 = 3.7.1 =
 * Menüpunkte für Spendenaktionen erscheinen nur, wenn Aktionen-Management im Pet-Manager aktiv ist
@@ -277,6 +280,9 @@ Neben den eingebauten Konfigurationsmöglichkeiten für die Listen- und der Deta
 *Release Datum - 13.06.2019*
 
 == Upgrade Notice ==
+
+= 3.7.2 =
+The fundraiser order popup uses the mobile column count and can be scrolled on phones.
 
 = 3.7.1 =
 Fundraiser admin screens follow the Aktionen-Management switch in Pet-Manager.
