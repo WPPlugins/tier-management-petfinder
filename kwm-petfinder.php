@@ -8,7 +8,7 @@ Author URI: https://inventive-spirit.de/
 Text Domain: tier-management-petfinder
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
-Version: 3.7.2
+Version: 3.7.3
 */
 
 use Yoast\WP\SEO\Presenters\Twitter\Image_Presenter as Twitter_Image_Presenter;
@@ -80,7 +80,7 @@ function kwm_petfinder_fundraiser_enabled() {
 }
 
 define('KWM_PETFINDER_IMAGE_BASE', KWM_PETFINDER_SERVICE_URL . '/modules/Tier-Management/');
-define('KWM_PETFINDER_VERSION', '3.7.2');
+define('KWM_PETFINDER_VERSION', '3.7.3');
 
 require_once(plugin_dir_path( __FILE__ ) . 'globals.php');
 require_once(plugin_dir_path( __FILE__ ) . 'options.php');

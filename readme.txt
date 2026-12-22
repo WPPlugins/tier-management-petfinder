@@ -3,7 +3,7 @@ Contributors: sque
 Tags: pet, animals, shelter, pet-manager, adoption
 Requires at least: 6.6
 Tested up to: 7.1
-Stable tag: 3.7.2
+Stable tag: 3.7.3
 Requires PHP: 7.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -87,6 +87,11 @@ Neben den eingebauten Konfigurationsmöglichkeiten für die Listen- und der Deta
 
 
 == Changelog ==
+
+= 3.7.3 =
+* Bestellfenster bleibt auf dem iPhone im sichtbaren Bereich und lässt sich scrollen
+* Bestellfenster bleibt bedienbar, auch wenn ein Cache-Plugin die Plugin-CSS nicht ausliefert
+* Spaltenzahl im Bestellfenster greift auch ohne diese CSS-Datei
 
 = 3.7.2 =
 * Bestellfenster der Spendenaktion nutzt auf dem Handy die mobile Spaltenzahl und lässt sich scrollen
@@ -280,6 +285,9 @@ Neben den eingebauten Konfigurationsmöglichkeiten für die Listen- und der Deta
 *Release Datum - 13.06.2019*
 
 == Upgrade Notice ==
+
+= 3.7.3 =
+The fundraiser order popup keeps its column count and scrolling when a cache plugin omits the stylesheet.
 
 = 3.7.2 =
 The fundraiser order popup uses the mobile column count and can be scrolled on phones.
